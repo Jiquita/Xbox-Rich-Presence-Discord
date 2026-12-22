@@ -70,6 +70,7 @@ If you're not seeing any image while playing your game or you need help with any
 | Game Title | Link | Status |
 | --- | --- | --- |
 | Coral Island | [Image link](https://image.api.playstation.com/vulcan/ap/rnd/202310/3018/578c25e83d7fe754a625ae6910d84e4ce12d420f9771beb1.png) | ✔ |
+| Avatar: Frontiers of Pandora | [Image link](https://i.imgur.com/mV4acih.jpeg) | ✔ |
 | DRAGON BALL: Sparking! ZERO | [Image link](https://media.vandal.net/m/13/136622/dragon-ball-sparking-zero-2024101110434740_1.jpg) | ✔ |
 | Test Drive Unlimited | [Image link](https://assets-prd.ignimgs.com/2023/12/23/tdu1-1703350705146.jpg) | ✔ |
 | Test Drive Unlimited 2 | [Image link](https://cdn2.steamgriddb.com/grid/9ed3fca2a9d9d1ddc50efedc993d14ae.jpg) | ✔ |
@@ -109,6 +110,7 @@ If you're not seeing any image while playing your game or you need help with any
 | BlazBlue Continuum Shift | [Image link](https://assets-prd.ignimgs.com/2022/03/03/blazblueextend-1646342239729.jpg?width=1024) | ✔ |
 | Rock Of Ages | [Image link](https://assets-prd.ignimgs.com/2022/01/19/rock-of-ages-1-button-1642582677635.jpg?width=1024) | ✔ |
 | Persona 4 Arena | [Image link](https://assets-prd.ignimgs.com/2022/01/21/persona-4-arena-button-1642751368674.jpg) | ✔ |
+| SIGNALIS | [Image link](https://cdn2.steamgriddb.com/grid/25f2010ea3dc4c8287b687e1bc8f1911.png) | ✔ |
 | Silent Hill Homecoming | [Image link](https://cdn2.steamgriddb.com/grid/591e4177925d047ddd7fcc018f825a56.jpg) | ✔ |
 | Silent Hill: Downpour | [Image link](https://cdn2.steamgriddb.com/grid/16c2f163b036939d4178a21ade6283c4.png) | ✔ |
 | Silent Hill: HD Collection | [Image link](https://cdn2.steamgriddb.com/grid/bf881d4611a2941ecbf549a41e5a8905.png) | ✔ |
@@ -172,6 +174,10 @@ If you're not seeing any image while playing your game or you need help with any
 | FINAL FANTASY RESONANCE DEMO | [Image link](https://image.api.playstation.com/vulcan/ap/rnd/202604/2403/d6ab523de867166ab90184745acbbceaec711b04601d04c5.png) | ✔ |
 | STRANGER OF PARADISE FINAL FANTASY ORIGIN | [Image link](https://image.api.playstation.com/vulcan/ap/rnd/202303/1609/989cf79d37b39ba924c0f3f5968816ae6e8077afe72e3e1b.png) | ✔ |
 | STRANGER OF PARADISE FINAL FANTASY ORIGIN DEMO VERSION | [Image link](https://image.api.playstation.com/vulcan/ap/rnd/202203/0202/wsQ1bDHAFqsFUQRg482jbl0r.png) | ✔ |
+| NieR:Automata BECOME AS GODS Edition | [Image link](https://cdn2.steamgriddb.com/grid/6451b254caec5ca57933886e61c30a3d.png) | ✔ |
+| NIER | [Image link](https://cdn2.steamgriddb.com/grid/5646a63e23f4667a11de6134120c5060.png) | ✔ |
+| NieR Replicant ver.1.22474487139... | [Image link](https://cdn2.steamgriddb.com/grid/e98116e8bdf418f44cf7492e3a765768.png) | ✔ |
+| No More Heroes 3 | [Image link](https://cdn2.steamgriddb.com/grid/fa4c76a1b029c0b48082787bdc2bcff8.png) | ✔ |
 | Just Dance Free Experience | [Image link](https://image.api.playstation.com/vulcan/ap/rnd/202509/1518/b261aecaf55267fbba4c3fff32865284c7bd3ce1809219b2.png) | ✔ |
 | Just Dance | [Image link](https://image.api.playstation.com/vulcan/ap/rnd/202509/1518/b261aecaf55267fbba4c3fff32865284c7bd3ce1809219b2.png) | ✔ |
 | DJMAX RESPECT V | [Image link](https://cdn2.steamgriddb.com/grid/3abad52adffb24bc7df8a5d79d076184.png) | ✔ |
@@ -225,8 +231,15 @@ If you're not seeing any image while playing your game or you need help with any
 | Back 4 Blood | [Image link](https://image.api.playstation.com/vulcan/ap/rnd/202011/1900/sSZEg1DFAUrfWsA7ltLwpCdu.png) | ✔ |
 | Minecraft: Story Mode - Season Two | [Image link](https://assets1.ignimgs.com/2017/08/03/minecraft-story-mode-season-2---button-1501797034951.jpg?width=1024) | ✔ |
 | Grand Theft Auto V | [Image link](https://image.api.playstation.com/cdn/UP1004/CUSA00419_00/bTNSe7ok8eFVGeQByA5qSzBQoKAAY32R.png) | ✔ |
+| Grand Theft Auto Online | [Image link](https://cdn2.steamgriddb.com/grid/73f62377a5ca54fe993400cd922f7d61.jpg) | ✔ |
+| Grand Theft Auto V (Xbox One) | [Image link](https://image.api.playstation.com/cdn/UP1004/CUSA00419_00/bTNSe7ok8eFVGeQByA5qSzBQoKAAY32R.png) | ✔ |
+| Grand Theft Auto VI | [Image link](https://cdn2.steamgriddb.com/grid/3319bd862662e4c69e43ad5cacefb9a6.png) | ✔ |
 | GTA V | [Image link](https://image.api.playstation.com/cdn/UP1004/CUSA00419_00/bTNSe7ok8eFVGeQByA5qSzBQoKAAY32R.png) | ✔ |
 | GTA IV | [Image link](https://www.fayerwayer.com/resizer/4gdSuTwZXtyIze2E34gKL8g45x8=/1024x1024/filters:format(jpg):quality(70)/cloudfront-us-east-1.images.arcpublishing.com/metroworldnews/OXERM3AVUBDQDLUGS7HLPGD3QM.jpg) | ✔ |
+| Grand Theft Auto IV | [Image link](https://www.fayerwayer.com/resizer/4gdSuTwZXtyIze2E34gKL8g45x8=/1024x1024/filters:format(jpg):quality(70)/cloudfront-us-east-1.images.arcpublishing.com/metroworldnews/OXERM3AVUBDQDLUGS7HLPGD3QM.jpg) | ✔ |
+| Grand Theft Auto: Vice City – The Definitive Edition | [Image link](https://cdn2.steamgriddb.com/grid/cca762db962546b8d218490caa867e93.png) | ✔ |
+| Grand Theft Auto: San Andreas – The Definitive Edition | [Image link](https://cdn2.steamgriddb.com/grid/7c91a1a18f90c3c0c1f5d080f8a95a78.png) | ✔ |
+| Grand Theft Auto III – The Definitive Edition | [Image link](https://cdn2.steamgriddb.com/grid/cd5bbf03eebfe45f78ec41324738ef05.png) | ✔ |
 | Forza Horizon 5 | [Image link](https://cdn2.steamgriddb.com/icon/981ee11c08e460dc540242ee105b5ced/32/512x512.png) | ✔ |
 | Halo Infinite | [Image link](https://cdn2.steamgriddb.com/grid/ad3613baccebc39f8d17615c108b34f2.png) | ✔ |
 | Borderlands | [Image link](https://media.vandal.net/m/71969/borderlands-edicion-juego-del-ano-201943163663_9.jpg) | ✔ |
@@ -256,7 +269,7 @@ If you're not seeing any image while playing your game or you need help with any
 | Spotify Xbox - Music and Podcasts | [Image link](https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/1f/85/04/1f85048c-e420-06fb-ec42-a1048fd3506b/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/1024x1024.jpg) | ✔ |
 | VLC UWP | [Image link](https://images-eds-ssl.xboxlive.com/image?url=4rt9.lXDC4H_93laV1_eHHFT949fUipzkiFOBH3fAiZZUCdYojwUyX2aTonS1aIwMrx6NUIsHfUHSLzjGJFxxiJK_HEPrjdesdyeQIKBd8CoiFrgY4r.ZkWqv.BA5Ada9hOspX.JXdTZc317jZzDuPJwizLoQfyhPuJ4J9LdU9k-&format=source) | ✔ |
 | Microsoft Edge | [Image link](https://cdn2.steamgriddb.com/grid/a3103498620c4e279cdbed83fb95b728.png) | ✔ |
-| VALORANT | [Image link](https://cdn2.steamgriddb.com/grid/af0aa72953e2c9642d7f8e305d917a52.png) | ✔ |
+| VALORANT | [Image link](https://cdn2.steamgriddb.com/grid/772d0b9b41697908538a83496f2925e7.png) | ✔ |
 | Genshin Impact | [Image link](https://cdn2.steamgriddb.com/grid/42de707e3e52a0b8345bbc985af0060b.png) | ✔ |
 | Zenless Zone Zero | [Image link](https://cdn2.steamgriddb.com/grid/9a312e8ee540ea13780981af9ee65646.png) | ✔ |
 | COD: Black Ops II | [Image link](http://s01.riotpixels.net/data/fd/25/fd25444d-d9a1-43b7-9a20-04644ee26432.jpg/cover.call-of-duty-black-ops-2.1024x1024.2014-04-24.133.jpg) | ✔ |
@@ -333,7 +346,8 @@ If you're not seeing any image while playing your game or you need help with any
 | Kinect Sports | [Image link](https://assets-prd.ignimgs.com/2022/02/07/kinectsports-sq-1644266059534.jpg) | ✔ |
 | Kinect Sports: Season Two | [Image link](https://assets-prd.ignimgs.com/2022/03/14/kinectsports-1647287133102.jpg) | ✔ |
 | NEED FOR SPEED MOST WANTED | [Image link](https://cdn2.steamgriddb.com/grid/eaa34279de6b20cc33e12bb150f0f32e.jpg) | ✔ |
-| Terraria – Xbox 360 Edition | [Image link](https://www.gamereactor.eu/media/28/terrariaparaxbox_742841b.jpg) | ✔ |
+| Terraria - Xbox 360 Edition | [Image link](https://cdn2.steamgriddb.com/grid/bbbcc91f3c7288fd9233caf509fc4189.jpg) | ✔ |
+| Terraria | [Image link](https://cdn2.steamgriddb.com/grid/bbbcc91f3c7288fd9233caf509fc4189.jpg) | ✔ |
 | Call of Duty: Ghosts | [Image link](https://image.api.playstation.com/cdn/EP0002/CUSA00025_00/IUeXkREOFg6l0BCgYUe4DxCSlryK8iPT.png) | ✔ |
 | Dead Space 3 | [Image link](https://i.gadgets360cdn.com/products/large/460509-dead-space-3-ultimate-edition-playstation-3-front-cover-1000x1000-1656405233.jpeg) | ✔ |
 | Dead Space 2 | [Image link](https://cdn2.steamgriddb.com/grid/db9479550af49e4214af583bf0816551.png) | ✔ |
@@ -406,6 +420,14 @@ If you're not seeing any image while playing your game or you need help with any
 | Saints Row IV | [Image link](https://i.ebayimg.com/images/g/EW4AAOSwj51jNWUe/s-l1600.jpg) | ✔ |
 | Saints Row IV: Re-Elected | [Image link](https://image.api.playstation.com/cdn/UP2047/CUSA01164_00/nhM6vndQ0hzEwA6FKh99Kjq9ILNaQ8tm.png) | ✔ |
 | Saints Row: Gat out of Hell | [Image link](https://assets-prd.ignimgs.com/2022/01/07/saints-row-iv-gat-out-of-hell-button-1641598025730.jpg) | ✔ |
+| METRO 2033 Redux (XBOX One) | [Image link](https://cdn2.steamgriddb.com/grid/7402ff161b0a02dac38cf6bd80a93f4a.jpg) | ✔ |
+| METRO 2033 Redux | [Image link](https://cdn2.steamgriddb.com/grid/7402ff161b0a02dac38cf6bd80a93f4a.jpg) | ✔ |
+| Metro 2033 | [Image link](https://cdn2.steamgriddb.com/grid/fd6c410fe151ccb2800af508f8057a36.jpg) | ✔ |
+| METRO Last Light Redux (XBOX One) | [Image link](https://cdn2.steamgriddb.com/grid/98409650a61cb015aff8e4e7abae140a.jpg) | ✔ |
+| Metro Last Light Redux | [Image link](https://cdn2.steamgriddb.com/grid/98409650a61cb015aff8e4e7abae140a.jpg) | ✔ |
+| Metro: Last Light | [Image link](https://cdn2.steamgriddb.com/grid/f60356af2e52e8399641513fdb6c08c0.png) | ✔ |
+| METRO Exodus | [Image link](https://cdn2.steamgriddb.com/grid/dcc6eb2145ef8a8f576cb97b62e79359.png) | ✔ |
+| METRO 2039 | [Image link](https://cdn2.steamgriddb.com/grid/9eb818a4051bc5388c7d4a315cedd8a4.png) | ✔ |
 | ULTRA STREETFIGHTER IV | [Image link](https://image.api.playstation.com/cdn/UP9012/CUSA01846_00/bfVn55KvgbaZp7GKHm6VkNoq6EiHqFjF.png) | ✔ |
 | SUPER STREETFIGHTER IV ARCADE EDITION | [Image link](https://images.stopgame.ru/games/logos/12365/super_street_fighter_4_arcade_edition-square.jpg) | ✔ |
 | STREET FIGHTER IV | [Image link](https://cdn2.steamgriddb.com/file/sgdb-cdn/grid/dd32d86c8120238307307260fe0d81bd.png) | ✔ |
@@ -490,7 +512,21 @@ If you're not seeing any image while playing your game or you need help with any
 | DOOM 3 | [Image link](https://cdn2.steamgriddb.com/grid/e917c582a4c4b196c43e80feb52c05ac.png) | ✔ |
 | DOOM 3 BFG Edition | [Image link](https://cdn2.steamgriddb.com/grid/0d185edda159e971fac84cbc8ff26cc7.png) | ✔ |
 | DOOM + DOOM II | [Image link](https://cdn2.steamgriddb.com/grid/ea25dc16884c274e677a006c93b13994.jpg) | ✔ |
+| Devil May Cry HD Collection | [Image link](https://cdn2.steamgriddb.com/grid/54142cb001780325387591434b57f185.png) | ✔ |
+| Devil May Cry 4 | [Image link](https://cdn2.steamgriddb.com/grid/bf7de597c2f7fb917200635c3ffae2fa.png) | ✔ |
+| Devil May Cry 4 Special Edition | [Image link](https://cdn2.steamgriddb.com/grid/3f71986844e0d69dd7b205cae2cb3fb1.png) | ✔ |
 | Devil May Cry 5 | [Image link](https://assets1.ignimgs.com/2019/03/04/devil-may-cry-5---button-fin-1551739966394.jpg) | ✔ |
+| Devil May Cry 5 Special Edition | [Image link](https://cdn2.steamgriddb.com/grid/60a5157727e6afc41dc7740797faf205.png) | ✔ |
+| Dark Souls | [Image link](https://cdn2.steamgriddb.com/grid/b7f0cb39efd013878b363866c7f9f7d3.png) | ✔ |
+| DARK SOULS: REMASTERED | [Image link](https://cdn2.steamgriddb.com/grid/1e1caab15bbcf11f9dca3b928fcd76f0.png) | ✔ |
+| Dark Souls II | [Image link](https://cdn2.steamgriddb.com/grid/321b6c3178ed303721f43f6ed6cd27a3.png) | ✔ |
+| DARK SOULS II: Scholar of the First Sin | [Image link](https://cdn2.steamgriddb.com/grid/8f8299102e705503451db8ba953873b8.png) | ✔ |
+| DARK SOULS III | [Image link](https://cdn2.steamgriddb.com/grid/a46bb8dfc4117327157c182d283e9c58.jpg) | ✔ |
+| ELDEN RING | [Image link](https://cdn2.steamgriddb.com/grid/b677845905ccd63299c86ae6bfcff423.jpg) | ✔ |
+| ELDEN RING NIGHTREIGN | [Image link](https://cdn2.steamgriddb.com/grid/55dc83cf6cdd815f97842c9d8cad4434.png) | ✔ |
+| ARMORED CORE VI FIRES OF RUBICON | [Image link](https://cdn2.steamgriddb.com/grid/691127ec5143749d054f9ba8b2098877.png) | ✔ |
+| Sekiro: Shadows Die Twice | [Image link](https://image.api.playstation.com/vulcan/img/rnd/202010/2702/UyuYShCSlbt2LBZgN9TUtkMz.png?$100px$) | ✔ |
+| Sekiro: Shadows Die Twice - GOTY Edition | [Image link](https://image.api.playstation.com/vulcan/img/rnd/202010/2723/knxU5uU5aKvQChKX5OvWtSGC.png) | ✔ |
 | DRAGON BALL XENOVERSE | [Image link](https://cdn2.steamgriddb.com/grid/ed645df163c420c0f2ae8b51a29dab6b.png) | ✔ |
 | Mirror's Edge Catalyst | [Image link](https://image.api.playstation.com/cdn/EP0006/CUSA01499_00/BlmZA1q0foctr8IIDE6LcSXiuYnWtSGS.png) | ✔ |
 | eFootball 2024 | [Image link](https://image.api.playstation.com/vulcan/ap/rnd/202311/0206/64c52a51a6c017c6d8600d1cc5e52d6780dedc905b1ee5ab.png) | ✔ |
